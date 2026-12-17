@@ -1,0 +1,35 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets / environment
+.env
+*.local
+
+# Data / logs
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Agent working memory: internal journals and design notes ("where I left off",
+# brainstorms, the skill spec). Kept local — out of the public repo.
+# CLAUDE.md (at the root) stays versioned; the public rationale lives in DECISIONS.md.
+.claude/
+
+# Internal research benchmark: evaluation artifacts + personal research outputs. Local only.
+benchmark/
